@@ -13,7 +13,7 @@ Estagiário de QA na FITec, atuando em projetos para a Acer, e formando em Anál
 - Apresentação e experiência profissional
 - Projetos com links para demo e código
 - Competências técnicas, formação, certificações e idiomas
-- Contato e download do currículo em PDF
+- Contato
 
 ## Tecnologias e conceitos
 
