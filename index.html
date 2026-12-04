@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Portfólio Luiz Araujo</title>
+<meta name="description" content="Portfólio de Luiz Araujo: QA, testes de software, automação com Playwright e desenvolvimento web.">
 <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -51,6 +52,7 @@ p{margin:0 0 12px;max-width:68ch}
 .entry ul{margin:0;padding:0;list-style:none;max-width:70ch}
 .entry li{padding-left:22px;position:relative;margin-bottom:6px}
 .entry li::before{content:">";position:absolute;left:0;color:var(--amber)}
+.entry .links{margin:10px 0 0;display:flex;gap:16px;flex-wrap:wrap}
 .status{display:inline-block;border:1px solid var(--amber);color:var(--amber);padding:0 8px;font-size:14px;margin-left:8px;vertical-align:middle;animation:blink 2s steps(1) infinite}
 .stats{display:flex;gap:26px;flex-wrap:wrap;margin:18px 0 0}
 .stats div{border:1px solid var(--dim);padding:8px 14px}
@@ -58,6 +60,7 @@ p{margin:0 0 12px;max-width:68ch}
 .stats span{color:var(--dim);font-size:13px}
 a{color:var(--amber);text-decoration:none;border-bottom:1px dashed var(--amber)}
 a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none}
+.btn{display:inline-block;border:1px solid var(--amber);padding:4px 14px;margin-top:16px}
 .ch{display:grid;grid-template-columns:110px 1fr;gap:4px 12px;max-width:560px}
 .ch dt{color:var(--dim)} .ch dd{margin:0}
 /* boot */
@@ -89,8 +92,8 @@ a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none
 
   <div class="app">
     <header>
-      <span><b>SEEGSON CORP.</b> // TERMINAL DE PESSOAL</span>
-      <span>ESTAÇÃO SEVASTOPOL · SETOR 4</span>
+      <span><b>LUIZ.OS</b> // TERMINAL PESSOAL</span>
+      <span>CAMPINAS-SP · BRASIL</span>
       <span id="clock">--:--:--</span>
     </header>
 
@@ -98,48 +101,97 @@ a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none
       <nav aria-label="Menu principal">
         <h2>DIRETÓRIO</h2>
         <button data-go="sobre" aria-current="true">1. Identificação</button>
-        <button data-go="skills">2. Módulos técnicos</button>
-        <button data-go="exp">3. Registro de serviço</button>
-        <button data-go="edu">4. Formação</button>
-        <button data-go="lang">5. Idiomas</button>
-        <button data-go="contato">6. Contato</button>
-        <small>Teclas 1–6 também navegam.</small>
+        <button data-go="projetos">2. Projetos</button>
+        <button data-go="skills">3. Módulos técnicos</button>
+        <button data-go="exp">4. Experiência</button>
+        <button data-go="edu">5. Formação</button>
+        <button data-go="cert">6. Certificações</button>
+        <button data-go="contato">7. Contato</button>
+        <small>Teclas 1–7 também navegam.</small>
       </nav>
 
       <main class="screen" id="screen" tabindex="-1">
 
         <section id="sobre" class="on">
           <h1>LUIZ ARAUJO</h1>
-          <p class="path">/pessoal/identificacao · cargo: estagiário de QA · formação: ADS</p>
-          <p class="cursor">Desenvolvimento e Engenharia de Software.</p>
-          <p>Atuo na área de Tecnologia da Informação com interesse em desenvolvimento e engenharia de software. Contribuo com conhecimentos em programação, testes, APIs, bancos de dados e desenvolvimento de sistemas.</p>
+          <p class="path">/pessoal/identificacao · QA · testes de software · desenvolvimento web</p>
+          <p class="cursor">Qualidade de software, do teste manual à automação.</p>
+          <p>Sou estagiário de QA na FITec, atuando em projetos para a Acer, e formando em Análise e Desenvolvimento de Sistemas pela Fatec Campinas (dez/2026).</p>
+          <p>No dia a dia, elaboro e executo casos de teste, investigo bugs com SQL e MongoDB, registro e acompanho defeitos no Jira e escrevo documentação técnica junto às equipes de desenvolvimento. Fora do estágio, desenvolvo projetos com React, TypeScript, PHP e Python, incluindo um e-commerce com testes automatizados em Playwright.</p>
           <div class="stats">
-            <div><em>2026</em><span>QA na FITec</span></div>
-            <div><em>6+</em><span>linguagens</span></div>
+            <div><em>QA</em><span>estágio na FITec</span></div>
+            <div><em>3</em><span>projetos publicados</span></div>
             <div><em>B2</em><span>inglês, TOEIC</span></div>
+          </div>
+        </section>
+
+        <section id="projetos">
+          <h3>PROJETOS</h3>
+          <p class="path">/projetos · código aberto no GitHub</p>
+
+          <div class="entry">
+            <h3>Kurio – Marketplace de NFTs</h3>
+            <p class="meta">Teste técnico · React · TypeScript · Tailwind CSS · Zod · Playwright</p>
+            <ul>
+              <li>E-commerce com login, carrinho, cupons, checkout e atualizações em tempo real (Socket.IO).</li>
+              <li>API REST simulada no navegador com MSW e contratos validados por schemas Zod.</li>
+              <li>Testes E2E e visuais em Playwright no desktop e no mobile, cobrindo cenários de falha como pagamento recusado, sessão expirada e rede offline.</li>
+              <li>Auditoria de desempenho com Lighthouse e deploy na Vercel.</li>
+            </ul>
+            <p class="links">
+              <a href="https://kurio-nft-marketplace-blue.vercel.app/" target="_blank" rel="noopener">ver demo</a>
+              <a href="https://github.com/Luiz-Araujo8/kurio-nft-marketplace" target="_blank" rel="noopener">ver código</a>
+            </p>
+          </div>
+
+          <div class="entry">
+            <h3>Sistema de Gestão de Estoque</h3>
+            <p class="meta">PHP 8 · MySQL · JavaScript · Bootstrap 5</p>
+            <ul>
+              <li>CRUD de produtos com login, categorias, busca e filtros via AJAX, sem recarregar a página.</li>
+              <li>Estatísticas em SQL com LEFT JOIN e GROUP BY.</li>
+              <li>Proteção contra SQL Injection (PDO com prepared statements) e XSS.</li>
+            </ul>
+            <p class="links">
+              <a href="https://github.com/Luiz-Araujo8/projeto-crud" target="_blank" rel="noopener">ver código</a>
+            </p>
+          </div>
+
+          <div class="entry">
+            <h3>Organizador Automático de Arquivos</h3>
+            <p class="meta">Python</p>
+            <ul>
+              <li>Script que organiza os arquivos de uma pasta por categoria (imagens, vídeos, documentos, músicas) a partir da extensão.</li>
+            </ul>
+            <p class="links">
+              <a href="https://github.com/Luiz-Araujo8/Organizador-Automatico-de-Arquivos" target="_blank" rel="noopener">ver código</a>
+            </p>
           </div>
         </section>
 
         <section id="skills">
           <h3>MÓDULOS TÉCNICOS</h3>
           <p class="path">/sistema/modulos · todos operacionais</p>
-          <div class="grp"><h4>Linguagens</h4><div class="tags"><span>JavaScript</span><span>Python</span><span>Java</span><span>C++</span><span>PHP</span><span>HTML</span><span>CSS</span></div></div>
-          <div class="grp"><h4>Bancos de dados</h4><div class="tags"><span>SQL</span><span>MongoDB</span></div></div>
-          <div class="grp"><h4>Qualidade e testes</h4><div class="tags"><span>Testes de API</span><span>Automação de testes</span><span>Validação</span><span>Playwright</span><span>Postman</span></div></div>
-          <div class="grp"><h4>Ferramentas e processos</h4><div class="tags"><span>Git</span><span>Docker</span><span>Scrum</span><span>Jira</span></div></div>
+          <div class="grp"><h4>Testes e qualidade</h4><div class="tags"><span>Testes funcionais</span><span>Regressão</span><span>Exploratórios</span><span>E2E</span><span>Testes de API</span><span>Casos de teste</span><span>Playwright</span><span>Postman</span></div></div>
+          <div class="grp"><h4>Linguagens</h4><div class="tags"><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>PHP</span><span>Java</span><span>SQL</span></div></div>
+          <div class="grp"><h4>Web</h4><div class="tags"><span>React</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>APIs REST</span></div></div>
+          <div class="grp"><h4>Bancos de dados</h4><div class="tags"><span>MySQL</span><span>MongoDB</span></div></div>
+          <div class="grp"><h4>Ferramentas e processos</h4><div class="tags"><span>Jira</span><span>Git/GitHub</span><span>Docker</span><span>Scrum</span><span>QAS/HML</span></div></div>
         </section>
 
         <section id="exp">
-          <h3>REGISTRO DE SERVIÇO</h3>
+          <h3>EXPERIÊNCIA</h3>
           <p class="path">/pessoal/historico/profissional</p>
           <div class="entry">
             <h3>Estagiário de Quality Assurance (QA) <span class="status">ATIVO</span></h3>
-            <p class="meta">Fundação para Inovações Tecnológicas (FITec) · fevereiro/2026 – atual</p>
+            <p class="meta">Fundação para Inovações Tecnológicas (FITec) · Campinas-SP · fevereiro/2026 – atual</p>
             <ul>
-              <li>Executo testes funcionais, exploratórios, de regressão e unitários em aplicações.</li>
-              <li>Uso bancos de dados para consultas, validação de informações e preparação de dados para diferentes cenários de teste.</li>
-              <li>Trabalho com Git/GitHub e Docker no fluxo de desenvolvimento e testes, com versionamento e ambientes de aplicação.</li>
-              <li>Colaboro com desenvolvedores e analistas na identificação e resolução de problemas.</li>
+              <li>Atuação em projetos para a Acer, em equipe ágil (Scrum) com desenvolvedores e analistas.</li>
+              <li>Elaboração e execução de casos de teste e checklists com base em requisitos e regras de negócio.</li>
+              <li>Testes funcionais, exploratórios, de regressão e unitários em ambientes QAS e HML.</li>
+              <li>Registro e acompanhamento de bugs no Jira, com retestes das correções.</li>
+              <li>Uso frequente de SQL e MongoDB para escrever e validar consultas e preparar massa de teste.</li>
+              <li>Elaboração de documentação técnica sobre os sistemas do projeto.</li>
             </ul>
           </div>
         </section>
@@ -150,35 +202,44 @@ a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none
           <div class="entry">
             <h3>Análise e Desenvolvimento de Sistemas</h3>
             <p class="meta">Fatec Campinas · janeiro/2024 – dezembro/2026</p>
-            <ul><li>Engenharia de software, arquitetura de sistemas, análise de requisitos e identificação de falhas/bugs no nível de código.</li></ul>
+            <ul><li>Engenharia de software, arquitetura de sistemas, banco de dados e análise de requisitos.</li></ul>
           </div>
           <div class="entry">
             <h3>Técnico em Desenvolvimento de Sistemas</h3>
             <p class="meta">Senac, ensino médio técnico · janeiro/2020 – dezembro/2023</p>
-            <ul><li>HTML, CSS, PHP, Java e MySQL; lógica de programação e modelagem de banco de dados.</li>
-            <li>Desenvolvimento de sistemas web, manutenção e suporte técnico.</li>
-            <li>Fundamentos de redes de computadores e noções de segurança da informação.</li></ul>
+            <ul><li>Desenvolvimento web, modelagem de banco de dados, manutenção e suporte técnico e fundamentos de redes.</li></ul>
           </div>
         </section>
 
-        <section id="lang">
-          <h3>IDIOMAS</h3>
-          <p class="path">/pessoal/comunicacao</p>
+        <section id="cert">
+          <h3>CERTIFICAÇÕES E IDIOMAS</h3>
+          <p class="path">/pessoal/certificacoes</p>
           <div class="entry">
-            <h3>Inglês · B2 (intermediário-avançado)</h3>
-            <p class="meta">TOEIC Listening and Reading · certificação de proficiência</p>
+            <ul>
+              <li>Testes Exploratórios · Udemy · 2026</li>
+              <li>Cyber Threat Management · Cisco Networking Academy · 2026</li>
+              <li>Networking Basics · Cisco Networking Academy · 2026</li>
+              <li>TOEIC Listening and Reading · ETS · 2025</li>
+            </ul>
+          </div>
+          <div class="entry">
+            <ul>
+              <li>Inglês · B2 (intermediário-avançado)</li>
+              <li>Português · nativo</li>
+            </ul>
           </div>
         </section>
 
         <section id="contato">
           <h3>CONTATO</h3>
           <p class="path">/comunicacao/canal-aberto</p>
-          <p>Abra um canal comigo para falar sobre vagas, projetos ou testes de software.</p>
+          <p>Aberto a oportunidades como QA Júnior, Analista de Testes, Analista de Suporte ou Desenvolvedor Júnior.</p>
           <dl class="ch">
             <dt>E-mail</dt><dd><a href="mailto:lfra270705@gmail.com">lfra270705@gmail.com</a></dd>
             <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/luiz-araujo-70428929b" target="_blank" rel="noopener">linkedin.com/in/luiz-araujo-70428929b</a></dd>
             <dt>GitHub</dt><dd><a href="https://github.com/Luiz-Araujo8" target="_blank" rel="noopener">github.com/Luiz-Araujo8</a></dd>
           </dl>
+          <a class="btn" href="curriculo.pdf" download>baixar currículo (PDF)</a>
         </section>
 
       </main>
@@ -196,19 +257,25 @@ a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var boot = document.getElementById('boot'), out = document.getElementById('bootText');
   var lines = [
-    'SEEGSON CORPORATION · SISTEMA OPERACIONAL APOLLO v3.4',
+    'LUIZ.OS v2.0 · TERMINAL PESSOAL',
     'Verificando memória ............ OK',
     'Montando volume /pessoal ....... OK',
+    'Carregando projetos ............ OK',
     'Carregando módulos técnicos .... OK',
-    'Autenticando visitante ......... OK',
     '',
     'Terminal pronto. Bem-vindo.'
   ];
   var done = false, timer;
+
+  // A animação de inicialização aparece só na primeira visita da sessão.
+  var seen = false;
+  try { seen = sessionStorage.getItem('bootSeen') === '1'; } catch (e) {}
+
   function finish(){
     if(done) return; done = true; clearTimeout(timer);
     boot.classList.add('off');
-    try{ document.getElementById('screen').focus({preventScroll:true}); }catch(e){}
+    try { sessionStorage.setItem('bootSeen', '1'); } catch (e) {}
+    try { document.getElementById('screen').focus({preventScroll:true}); } catch (e) {}
   }
   function type(i, j){
     if(done) return;
@@ -217,7 +284,9 @@ a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none
     if(j < lines[i].length){ out.textContent += lines[i][j]; timer = setTimeout(function(){ type(i, j+1); }, 12); }
     else timer = setTimeout(function(){ type(i+1, 0); }, 150);
   }
-  if(reduce){ out.textContent = lines.join('\n'); timer = setTimeout(finish, 600); } else type(0,0);
+  if(seen){ finish(); }
+  else if(reduce){ out.textContent = lines.join('\n'); timer = setTimeout(finish, 600); }
+  else type(0,0);
   document.getElementById('skip').addEventListener('click', finish);
 
   var btns = [].slice.call(document.querySelectorAll('nav button'));
@@ -231,9 +300,10 @@ a:hover,a:focus-visible{background:var(--amber);color:var(--bg);text-shadow:none
   }
   btns.forEach(function(b){ b.addEventListener('click', function(){ go(b.dataset.go); }); });
   document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape') finish();
+    if(e.key === 'Escape'){ finish(); return; }
+    if(!done || e.ctrlKey || e.metaKey || e.altKey) return;
     var n = parseInt(e.key, 10);
-    if(!e.ctrlKey && !e.metaKey && n >= 1 && n <= btns.length && !boot.classList.contains('off') === false) go(btns[n-1].dataset.go);
+    if(n >= 1 && n <= btns.length) go(btns[n-1].dataset.go);
   });
 
   var clock = document.getElementById('clock');
